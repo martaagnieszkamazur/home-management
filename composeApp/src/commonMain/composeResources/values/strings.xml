@@ -6,7 +6,7 @@
     <string name="back">Back</string>
     <string name="theme_color">Theme color</string>
     <string name="task_name">Task name</string>
-    <string name="time_period">Time period</string>
+    <string name="time_period">Repeat every [number] days</string>
     <string name="import_tasks">Import tasks</string>
     <string name="export_tasks">Export tasks</string>
     <string name="delete_task">Delete task</string>

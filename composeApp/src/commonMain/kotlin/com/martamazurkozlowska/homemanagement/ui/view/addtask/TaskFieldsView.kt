@@ -24,6 +24,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
+import com.martamazurkozlowska.homemanagement.ui.components.input.DigitOnlyInputTransformation
 import com.martamazurkozlowska.homemanagement.ui.components.modifier.clickableWithRoundedEffect
 import com.martamazurkozlowska.homemanagement.ui.components.taskitem.TaskItemColorUiModel
 import com.martamazurkozlowska.homemanagement.ui.theme.AppColors
@@ -153,6 +154,7 @@ private fun TimePeriodTextFieldView(
                 keyboardType = KeyboardType.Number,
                 imeAction = ImeAction.Done
             ),
+            inputTransformation = DigitOnlyInputTransformation(),
             lineLimits = TextFieldLineLimits.SingleLine,
             isError = isError,
             modifier = Modifier.fillMaxWidth()
