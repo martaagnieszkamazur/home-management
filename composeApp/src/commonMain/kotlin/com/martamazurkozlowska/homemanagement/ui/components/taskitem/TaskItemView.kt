@@ -142,6 +142,7 @@ private fun Modifier.backgroundEffect(task: TaskItemUiModel): Modifier {
 private fun TaskItemViewPreview() = AppTheme {
     TaskItemView(
         task = TaskItemUiModel(
+            id = 1,
             name = "Water monstera",
             remainingDays = 10,
             creationTimestampInSeconds = 222,

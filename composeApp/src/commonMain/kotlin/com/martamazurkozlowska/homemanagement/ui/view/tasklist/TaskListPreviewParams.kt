@@ -9,6 +9,7 @@ fun mockedTaskList() =listOf(
         title = "Tasks for today"
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Water monstera",
         remainingDays = 3,
         creationTimestampInSeconds = 11,
@@ -18,6 +19,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Water zamio",
         remainingDays = 0,
         creationTimestampInSeconds = 22,
@@ -27,6 +29,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Clean office",
         remainingDays = 5,
         creationTimestampInSeconds = 33,
@@ -36,6 +39,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Clean bathroom",
         remainingDays = 2,
         creationTimestampInSeconds = 44,
@@ -45,6 +49,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Fix the sockets",
         remainingDays = 8,
         creationTimestampInSeconds = 55,
@@ -54,6 +59,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Water monstera",
         remainingDays = 3,
         creationTimestampInSeconds = 66,
@@ -63,6 +69,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Water zamio",
         remainingDays = 0,
         creationTimestampInSeconds = 77,
@@ -72,6 +79,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Clean office",
         remainingDays = 5,
         creationTimestampInSeconds = 88,
@@ -81,6 +89,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Clean bathroom",
         remainingDays = 2,
         creationTimestampInSeconds = 99,
@@ -90,6 +99,7 @@ fun mockedTaskList() =listOf(
         notes = "",
     ),
     TaskItemUiModel(
+        id = 1,
         name = "Fix the sockets",
         remainingDays = 8,
         creationTimestampInSeconds = 111,

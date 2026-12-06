@@ -20,7 +20,9 @@ class AddTaskRepository(
         notes: String,
     ) {
         val existingTaskList: List<TaskItemApiModel> = taskList.map { it.toApiModel() }
+        val lastId = existingTaskList.maxOf { it.id }
         val newTask = TaskItemApiModel(
+            id = lastId + 1,
             name = name,
             timePeriodInSeconds = timePeriodInSeconds,
             creationTimestampInSeconds = Clock.System.now().epochSeconds,

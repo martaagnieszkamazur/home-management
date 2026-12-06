@@ -5,6 +5,7 @@ import kotlinx.serialization.Serializable
 
 @Serializable
 data class TaskItemUiModel(
+    val id: Int,
     val name: String,
     val remainingDays: Int,
     val creationTimestampInSeconds: Long,

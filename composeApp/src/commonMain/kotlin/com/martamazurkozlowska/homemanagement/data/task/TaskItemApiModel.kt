@@ -6,6 +6,9 @@ import kotlinx.serialization.Serializable
 @Serializable
 data class TaskItemApiModel(
 
+    @SerialName("id")
+    val id: Int,
+
     @SerialName("name")
     val name: String,
 

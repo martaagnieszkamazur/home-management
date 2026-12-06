@@ -10,6 +10,7 @@ import kotlin.time.Instant
 
 fun TaskItemUiModel.toApiModel() =
     TaskItemApiModel(
+        id = id,
         name = name,
         timePeriodInSeconds = timePeriodInSeconds,
         creationTimestampInSeconds = creationTimestampInSeconds,
@@ -19,6 +20,7 @@ fun TaskItemUiModel.toApiModel() =
     )
 
 fun TaskItemApiModel.toUiModel() = TaskItemUiModel(
+    id = id,
     name = name,
     remainingDays = getRemainingDays(),
     timePeriodInSeconds = timePeriodInSeconds,
